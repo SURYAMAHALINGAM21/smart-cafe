@@ -1,0 +1,26 @@
+# 1. Dependencies
+# Never upload node_modules; it can be recreated with 'npm install'
+node_modules/
+
+# 2. Environment Secrets (SECURITY CRITICAL)
+# This file contains your database password and API keys
+.env
+
+# 3. Logs
+# These are generated when errors occur during development
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 4. OS and IDE Files
+# Local settings specific to your computer
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 5. Database
+# If you are using a local sqlite database file
+*.sqlite
